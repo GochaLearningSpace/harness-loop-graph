@@ -1,0 +1,6 @@
+{
+  "A-1001": {"customer_id": "C-100", "item": "折りたたみ傘", "amount": 3200},
+  "A-1002": {"customer_id": "C-101", "item": "トナー黒", "amount": 8800},
+  "A-1003": {"customer_id": "C-102", "item": "業務用プリンター", "amount": 68000},
+  "A-1004": {"customer_id": "C-103", "item": "スニーカー", "amount": 7400}
+}

@@ -15,7 +15,27 @@
       "Bash(.venv/bin/python demos/loop_vs_langgraph_demo.py --fast)",
       "Bash(.venv/bin/python demos/langgraph_demo.py --fast --open)",
       "Bash(python --version)",
-      "Bash(python3 --version)"
+      "Bash(python3 --version)",
+      "Bash(python demos/01-harness-output-validation/demo.py --fast)",
+      "Bash(python3 demos/01-harness-output-validation/demo.py --fast)",
+      "Bash(python demos/03-loop-verifier-feedback/demo.py --fast)",
+      "Bash(python3 demos/03-loop-verifier-feedback/demo.py --fast)",
+      "Bash(python demos/04-loop-stop-conditions/demo.py --fast)",
+      "Bash(python3 demos/04-loop-stop-conditions/demo.py --fast)",
+      "Bash(python demos/07-relation-harness-wraps-loop/demo.py --fast)",
+      "Bash(python3 demos/07-relation-harness-wraps-loop/demo.py --fast)",
+      "Bash(python demos/10-relation-end-to-end/demo.py --fast)",
+      "Bash(python3 demos/10-relation-end-to-end/demo.py --fast)",
+      "Bash(python demos/02-harness-claude-code-hooks/demo.py --fast)",
+      "Bash(python3 demos/02-harness-claude-code-hooks/demo.py --fast)",
+      "Bash(.venv/Scripts/python demos/05-graph-required-steps/demo.py --fast)",
+      "Bash(.venv/bin/python demos/05-graph-required-steps/demo.py --fast)",
+      "Bash(.venv/Scripts/python demos/06-graph-parallel-resume/demo.py --fast)",
+      "Bash(.venv/bin/python demos/06-graph-parallel-resume/demo.py --fast)",
+      "Bash(.venv/Scripts/python demos/08-relation-graph-connects-loops/demo.py --fast)",
+      "Bash(.venv/bin/python demos/08-relation-graph-connects-loops/demo.py --fast)",
+      "Bash(.venv/Scripts/python demos/09-relation-agent-sdk/demo.py --fast)",
+      "Bash(.venv/bin/python demos/09-relation-agent-sdk/demo.py --fast)"
     ]
   }
 }

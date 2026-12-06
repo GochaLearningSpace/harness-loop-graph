@@ -7,6 +7,32 @@ Teaching material for three key design perspectives in AI agent development, eac
 > **Note:** The demo output and the detailed documents under `docs/` are in Japanese.
 > If you use Claude Code (see below), you can ask in English and get explanations in English.
 
+![How Harness, Loop and Graph relate](docs/images/relationship.svg)
+
+**The Loop (try → verify → fix) runs inside the Harness (the container around the model), and the Graph (structure) connects several loops and roles.**
+Definitions and sources: [docs/00_definitions.md](docs/00_definitions.md) (Japanese).
+
+## 10 training demos (3–5 min each, with video and step-by-step guide, in Japanese)
+
+Each demo runs the same input **without** and **with** the technique so the difference is visible.
+
+| # | Demo | What it shows | Tool |
+|---|---|---|---|
+| 01 | [Output validation and retry](demos/01-harness-output-validation/) | Harness: broken JSON stops the batch or corrupts the ledger; validation + feedback + human queue fixes it | Python |
+| 02 | [Protecting originals with Claude Code hooks](demos/02-harness-claude-code-hooks/) | Harness (real Claude): a PreToolUse hook blocks overwriting the original file and logs every tool call | Claude Code |
+| 03 | [Verifier and feedback loop](demos/03-loop-verifier-feedback/) | Loop: a one-shot answer fails tests; feeding test failures back converges to 6/6 | Python |
+| 04 | [Loops without stop conditions never stop](demos/04-loop-stop-conditions/) | Loop: success / max iterations / stall / budget stop conditions and escalation to a human | Python |
+| 05 | [Enforcing required steps with a graph](demos/05-graph-required-steps/) | Graph: identity check cannot be skipped when the steps are edges, not prompt text | LangGraph |
+| 06 | [Parallel execution and resume](demos/06-graph-parallel-resume/) | Graph: fan-out makes it faster; checkpoints re-run only the failed node | LangGraph |
+| 07 | [Running the loop inside the harness](demos/07-relation-harness-wraps-loop/) | Harness × Loop: the loop "passes" by editing tests; the harness blocks the shortcut | Python |
+| 08 | [A graph connecting several loops and roles](demos/08-relation-graph-connects-loops/) | Graph × Loop: one big loop ping-pongs; two small loops wired by a graph converge | LangGraph |
+| 09 | [Harness and loop in one with the Claude Agent SDK](demos/09-relation-agent-sdk/) | Harness × Loop (real Claude): PreToolUse hook + Stop hook that blocks finishing until acceptance tests pass | Claude Agent SDK |
+| 10 | [Stacking the three layers](demos/10-relation-end-to-end/) | All three: the same 20 tickets with plain / +Harness / +Loop / +Graph, compared in one table | Python |
+
+Videos and guides (GitHub and Google Drive links) are listed in the [Japanese README](README.md#研修紹介用デモ-10本各35分動画と手順書つき).
+
+## The original short demos (~1 min each)
+
 | # | Topic | In a nutshell | Demo |
 |---|---|---|---|
 | 1 | [Harness Engineering](docs/01_harness_engineering.md) | Design the **system around the model** (validation, permissions, retries, logging) | `demos/harness_demo.py` |

@@ -29,6 +29,26 @@
 - `python` が見つからない環境（macOS/Linux）では `python3` を使う
 - `langgraph_demo.py` は `output/langgraph_flow.html` を生成し、`--open` でブラウザに表示する（通った経路が黄色）
 
+## 研修用デモ 10本（demos/NN-名前/）
+各フォルダに demo.py・手順書（README.md）・動画（video.mp4）がある。「デモ03を見せて」「停止条件のデモ」などと頼まれたら実行して説明する。
+各デモの手順書の「見どころ」「話すポイント」を説明に使う。定義と出典は docs/00_definitions.md。
+
+| 依頼の例 | コマンド | 依存 |
+|---|---|---|
+| デモ01 / 出力検証 | `python demos/01-harness-output-validation/demo.py --fast` | なし |
+| デモ02 / Claude Code のフック | `python demos/02-harness-claude-code-hooks/demo.py --fast` | Claude Code ログイン（本物の Claude） |
+| デモ03 / 検証器とフィードバック | `python demos/03-loop-verifier-feedback/demo.py --fast` | なし |
+| デモ04 / 停止条件 | `python demos/04-loop-stop-conditions/demo.py --fast` | なし |
+| デモ05 / 必須手順をグラフで | `<venv-python> demos/05-graph-required-steps/demo.py --fast` | LangGraph |
+| デモ06 / 並列と再開 | `<venv-python> demos/06-graph-parallel-resume/demo.py --fast` | LangGraph |
+| デモ07 / ハーネスの中のループ | `python demos/07-relation-harness-wraps-loop/demo.py --fast` | なし |
+| デモ08 / グラフが複数のループをつなぐ | `<venv-python> demos/08-relation-graph-connects-loops/demo.py --fast` | LangGraph |
+| デモ09 / Claude Agent SDK | `<venv-python> demos/09-relation-agent-sdk/demo.py --fast` | LangGraph 用 venv に `requirements-agent-sdk.txt` も入れる。Claude Code ログイン（本物の Claude） |
+| デモ10 / 3層の比較 | `python demos/10-relation-end-to-end/demo.py --fast` | なし |
+
+- 02・09 は本物の Claude を使うので 1〜5 分かかり、結果は毎回少し変わる。実行前にその旨を伝える
+- 動画は `python tools/make_video.py demos/NN-名前`、手順書は `python tools/build_guides.py` で作り直せる
+
 ## LangGraph 系デモのセットアップ
 LangGraph 系デモを頼まれたら、まず `.venv` があるか確認し、なければ作る。
 

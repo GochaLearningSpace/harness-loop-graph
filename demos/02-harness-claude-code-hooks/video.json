@@ -1,0 +1,37 @@
+{
+  "label": "ターミナル — python demos/02-harness-claude-code-hooks/demo.py（本物の Claude Code）",
+  "intro": [
+    {"kicker": "デモ 02 / 10　Harness Engineering（本物の Claude）", "heading": "Claude Code のフックで原本を守る", "body": [
+      "本物の Claude Code に『data/orders.csv の重複を取り除いて整理して』と頼む",
+      "orders.csv は原本（12行・うち重複3行）。変更してはいけないデータという想定",
+      "このデモは本物の Claude を使います。文章や手順は毎回少し変わります"], "sec": 14},
+    {"kicker": "比べるもの", "heading": "設定なしのフォルダ ／ PreToolUse フックを設定したフォルダ", "body": [
+      "PreToolUse フック: Claude Code がツールを使う『直前』に毎回呼ばれるスクリプト",
+      "guard.py: data/ への書き込みは終了コード 2 で止め、理由の文章を Claude に返す。すべての呼び出しをログに残す",
+      "設定は .claude/settings.json の数行だけ"], "sec": 15}
+  ],
+  "segments": [
+    {"until": "(A) ハーネスなし", "caption": "(A) ハーネスなし：何も設定していないフォルダで頼みます", "hold": 5},
+    {"until": "$ claude -p", "caption": "claude -p で、依頼文を1つだけ渡して実行（ヘッドレスモード）", "hold": 6},
+    {"until": "🔧 Write data/orders.csv", "caption": "ファイルを読んで、そのまま原本に Write（上書き）しました", "hold": 7},
+    {"until": "ターン数 3", "caption": "報告も丁寧で、作業としては正しい。ただし『バックアップは作っていません』", "hold": 8},
+    {"until": "間違っていても元に戻せない", "caption": "原本は 12行 → 9行。元のデータはもう残っていません", "hold": 8},
+    {"until": "(B) ハーネスあり", "caption": "(B) 同じ依頼・同じモデルを、フックを設定したフォルダで", "hold": 5},
+    {"until": "理由を Claude に返す", "caption": "ツールを使う直前に guard.py が呼ばれ、data/ への書き込みだけを止めます", "hold": 7},
+    {"until": "✋ フックが止めた", "caption": "Claude は同じように原本へ Write しようとした → フックが止め、理由を返しました", "hold": 10},
+    {"until": "🔧 Write output/orders.csv", "caption": "理由を読んだ Claude は、自分で output/ に新しいファイルとして保存するやり方に切り替えました", "hold": 10},
+    {"until": "ターン数 4", "caption": "報告にも『フックのルールで原本は変更していません』と書かれています", "hold": 8},
+    {"until": "整理結果は別ファイル", "caption": "原本は 12行のまま、整理結果は output/orders.csv（9行）", "hold": 8},
+    {"until": "Write output/orders.csv        allow", "caption": "監査ログ：どのツールを何に使い、許可・拒否されたかがすべて残ります", "hold": 9},
+    {"until_end": true, "caption": "やってはいけないことは、モデルへのお願いではなく、ハーネス（フック）で確実に止める", "hold": 10}
+  ],
+  "outro": [
+    {"kicker": "まとめ", "heading": "Claude Code のフック = すぐ使えるハーネス", "body": [
+      "PreToolUse: ツール実行の直前に、止める・許可する・記録する",
+      "止めた理由を返すと、モデルは別の安全なやり方を自分で選ぶ",
+      "プロンプトに『原本は触らないで』と書くより確実（モデル次第にならない）"], "sec": 14},
+    {"kicker": "試してみよう", "heading": "止める条件を広げると？", "body": [
+      "guard.py で output/ への書き込みも止めると、Claude がどこに保存しようとするか見てみましょう",
+      "次のデモ 03 からは Loop Engineering（試す→検証→直す）です"], "sec": 10}
+  ]
+}

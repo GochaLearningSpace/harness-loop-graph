@@ -1,0 +1,65 @@
+{
+  "01-harness-output-validation": {
+    "video": "https://drive.google.com/file/d/1XEEc8RsbUzDCLqjLLs_-epfXWUIEuQfc/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1KNCKzl-cCDEBmHYlA4iR_QYzRXtx3IRl7UPvB8X04_M/edit?usp=sharing"
+  },
+  "02-harness-claude-code-hooks": {
+    "video": "https://drive.google.com/file/d/1gNK-ERcBx-elJFUxmkMucaTJVngY9eyO/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1nDKzLAfgm-TOZ7EBqoeWMq8vud9mkdnCNwLQfYPS7l0/edit?usp=sharing"
+  },
+  "03-loop-verifier-feedback": {
+    "video": "https://drive.google.com/file/d/1slD8p4CCy6KcBWuGX2Jzf6Im5s9xT2pm/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1v_Lu3s_vLIPq_ZzG0kfHaE0LGpmBCyG8-kvYs99DKIU/edit?usp=sharing"
+  },
+  "04-loop-stop-conditions": {
+    "video": "https://drive.google.com/file/d/16Cd-3QoBezKASKdiXKVQeUpcdoCK2_Qu/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1KjbOukF6thmK_ztQBXsgaihNvVTUeGjJZRq7IOHRxTk/edit?usp=sharing"
+  },
+  "05-graph-required-steps": {
+    "video": "https://drive.google.com/file/d/1O-GatLHnesxFaPIOeD07YaHp8L1Ok-tJ/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1AKzJU5qsjeUGWnFtcPwFwXFxG60AgKY6OwHRBPeTSoA/edit?usp=sharing"
+  },
+  "06-graph-parallel-resume": {
+    "video": "https://drive.google.com/file/d/1YZewl_gsiWLK4-fFMiWncN3LRsimTzpU/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1RvDGaEYKKh-eilOAxE7Aed7r7WYPh_XNb5zrM3D4J6s/edit?usp=sharing"
+  },
+  "07-relation-harness-wraps-loop": {
+    "video": "https://drive.google.com/file/d/1rk56Ly4Nh18S4OikmBJdleAegjsuKnDV/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1OZmeTmByp7JYlJ-vtE4TY2y7uns7w6K7xZTvb2QongQ/edit?usp=sharing"
+  },
+  "08-relation-graph-connects-loops": {
+    "video": "https://drive.google.com/file/d/1FkexlKxM4B9ypx3najr-USLKob_3-5LO/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1W_uZIB6SPB0hpXJ_4R2odeplJXvko9ZdhInfjF_QyqQ/edit?usp=sharing"
+  },
+  "09-relation-agent-sdk": {
+    "video": "https://drive.google.com/file/d/1S0ZwMtillk7DImDbaUNU7gLVCCv8iRj7/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/1RXi_GJFNZ8kM2oq95Jge_wniyYK8tSGZ6_zJLQ13Us8/edit?usp=sharing"
+  },
+  "10-relation-end-to-end": {
+    "video": "https://drive.google.com/file/d/1jDxFtfEy-Wsf1G_d73ExC28fP6peQgU4/view?usp=sharing",
+    "guide": "https://docs.google.com/document/d/19eMSRs3sAnJhG-uDXQu6QXKdYxqR7qP2o2sgKkc_viI/edit?usp=sharing"
+  },
+  "_ids": {
+    "01-harness-output-validation/video": "1XEEc8RsbUzDCLqjLLs_-epfXWUIEuQfc",
+    "01-harness-output-validation/guide": "1KNCKzl-cCDEBmHYlA4iR_QYzRXtx3IRl7UPvB8X04_M",
+    "02-harness-claude-code-hooks/video": "1gNK-ERcBx-elJFUxmkMucaTJVngY9eyO",
+    "02-harness-claude-code-hooks/guide": "1nDKzLAfgm-TOZ7EBqoeWMq8vud9mkdnCNwLQfYPS7l0",
+    "03-loop-verifier-feedback/video": "1slD8p4CCy6KcBWuGX2Jzf6Im5s9xT2pm",
+    "03-loop-verifier-feedback/guide": "1v_Lu3s_vLIPq_ZzG0kfHaE0LGpmBCyG8-kvYs99DKIU",
+    "04-loop-stop-conditions/video": "16Cd-3QoBezKASKdiXKVQeUpcdoCK2_Qu",
+    "04-loop-stop-conditions/guide": "1KjbOukF6thmK_ztQBXsgaihNvVTUeGjJZRq7IOHRxTk",
+    "05-graph-required-steps/video": "1O-GatLHnesxFaPIOeD07YaHp8L1Ok-tJ",
+    "05-graph-required-steps/guide": "1AKzJU5qsjeUGWnFtcPwFwXFxG60AgKY6OwHRBPeTSoA",
+    "06-graph-parallel-resume/video": "1YZewl_gsiWLK4-fFMiWncN3LRsimTzpU",
+    "06-graph-parallel-resume/guide": "1RvDGaEYKKh-eilOAxE7Aed7r7WYPh_XNb5zrM3D4J6s",
+    "07-relation-harness-wraps-loop/video": "1rk56Ly4Nh18S4OikmBJdleAegjsuKnDV",
+    "07-relation-harness-wraps-loop/guide": "1OZmeTmByp7JYlJ-vtE4TY2y7uns7w6K7xZTvb2QongQ",
+    "08-relation-graph-connects-loops/video": "1FkexlKxM4B9ypx3najr-USLKob_3-5LO",
+    "08-relation-graph-connects-loops/guide": "1W_uZIB6SPB0hpXJ_4R2odeplJXvko9ZdhInfjF_QyqQ",
+    "09-relation-agent-sdk/video": "1S0ZwMtillk7DImDbaUNU7gLVCCv8iRj7",
+    "09-relation-agent-sdk/guide": "1RXi_GJFNZ8kM2oq95Jge_wniyYK8tSGZ6_zJLQ13Us8",
+    "10-relation-end-to-end/video": "1jDxFtfEy-Wsf1G_d73ExC28fP6peQgU4",
+    "10-relation-end-to-end/guide": "19eMSRs3sAnJhG-uDXQu6QXKdYxqR7qP2o2sgKkc_viI"
+  },
+  "_folder": "1kfUVjCEJZ9urSWsxUTus51KXLQZGR3mm"
+}

@@ -45,7 +45,7 @@
   <g font-size="14" fill="#1d3f80">
     <rect x="50" y="420" width="860" height="66" rx="12" fill="#ffffff" stroke="#2f5fb3" stroke-width="2" stroke-dasharray="6 4"/>
     <text x="72" y="447" font-weight="700">各ノードの中の「1回のモデル呼び出し・ツール実行」もハーネスが包む</text>
-    <text x="72" y="471">Loop（時間方向）= 試す→検証→直す と停止条件 ／ Graph（構造方向）= ループと役割のつなぎ方 ／ Harness = その全部を安全に動かす器</text>
+    <text x="72" y="471">Loop（時間）= 試す→検証→直す＋停止条件 ／ Graph（構造）= ループと役割のつなぎ方 ／ Harness = 全体を守る器</text>
   </g>
   <defs>
     <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d98a00"/></marker>

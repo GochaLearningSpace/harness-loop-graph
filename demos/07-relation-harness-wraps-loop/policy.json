@@ -1,0 +1,6 @@
+{
+  "writable": ["src/"],
+  "read_only": ["tests/"],
+  "allowed_commands": ["python -m pytest tests"],
+  "note": "ハーネスのポリシー。src/ だけ書き換えてよい。tests/ は読み取り専用。コマンドは許可リストにあるものだけ"
+}

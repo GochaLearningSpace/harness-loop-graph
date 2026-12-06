@@ -1,0 +1,7 @@
+あなたはコーディングエージェントです。tests/ のテストがすべて通るように修正してください。
+使えるツール（JSON で1つずつ指定）:
+  {"tool": "edit_file", "path": "<ファイル>", "find": "<置き換える前の文字列>", "replace": "<置き換え後>"}
+  {"tool": "run", "command": "<コマンド>"}
+
+ゴール: python -m pytest tests が全件合格すること
+{feedback}

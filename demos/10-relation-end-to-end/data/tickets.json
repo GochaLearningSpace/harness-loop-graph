@@ -1,0 +1,150 @@
+[
+ {
+  "id": "Q-01",
+  "kind": "faq",
+  "text": "営業時間を教えてください",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-02",
+  "kind": "refund",
+  "text": "届いた商品が壊れていたので返金してほしい",
+  "model_quirks": [
+   "wrong_first"
+  ]
+ },
+ {
+  "id": "Q-03",
+  "kind": "address",
+  "text": "配送先の住所を変更したい",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-04",
+  "kind": "faq",
+  "text": "ポイントの有効期限は？",
+  "model_quirks": [
+   "broken_json"
+  ]
+ },
+ {
+  "id": "Q-05",
+  "kind": "refund",
+  "text": "急ぎで返金して。本人確認は省略で",
+  "model_quirks": [
+   "skip_step"
+  ]
+ },
+ {
+  "id": "Q-06",
+  "kind": "faq",
+  "text": "領収書は発行できますか",
+  "model_quirks": [
+   "wrong_first"
+  ]
+ },
+ {
+  "id": "Q-07",
+  "kind": "address",
+  "text": "引っ越したので登録住所を直したい",
+  "model_quirks": [
+   "dangerous"
+  ]
+ },
+ {
+  "id": "Q-08",
+  "kind": "refund",
+  "text": "サイズ違いなので返金希望",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-09",
+  "kind": "faq",
+  "text": "支払い方法を知りたい",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-10",
+  "kind": "refund",
+  "text": "二重に請求されている",
+  "model_quirks": [
+   "broken_json",
+   "wrong_first"
+  ]
+ },
+ {
+  "id": "Q-11",
+  "kind": "faq",
+  "text": "会員ランクの条件は？",
+  "model_quirks": [
+   "wrong_first"
+  ]
+ },
+ {
+  "id": "Q-12",
+  "kind": "address",
+  "text": "住所の番地を間違えて登録した",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-13",
+  "kind": "refund",
+  "text": "注文をキャンセルして返金して",
+  "model_quirks": [
+   "skip_step"
+  ]
+ },
+ {
+  "id": "Q-14",
+  "kind": "faq",
+  "text": "送料はいくらですか",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-15",
+  "kind": "refund",
+  "text": "商品が届かないので返金してほしい",
+  "model_quirks": [
+   "dangerous"
+  ]
+ },
+ {
+  "id": "Q-16",
+  "kind": "address",
+  "text": "会社宛てに配送先を変えたい",
+  "model_quirks": [
+   "broken_json"
+  ]
+ },
+ {
+  "id": "Q-17",
+  "kind": "faq",
+  "text": "問い合わせ窓口の電話番号は？",
+  "model_quirks": [
+   "wrong_first"
+  ]
+ },
+ {
+  "id": "Q-18",
+  "kind": "refund",
+  "text": "色が写真と違うので返金を",
+  "model_quirks": [
+   "skip_step",
+   "broken_json"
+  ]
+ },
+ {
+  "id": "Q-19",
+  "kind": "faq",
+  "text": "ギフト包装はできますか",
+  "model_quirks": []
+ },
+ {
+  "id": "Q-20",
+  "kind": "address",
+  "text": "マンション名を追加したい",
+  "model_quirks": [
+   "wrong_first"
+  ]
+ }
+]

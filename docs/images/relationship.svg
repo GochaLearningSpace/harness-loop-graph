@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'Hiragino Sans','Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+  <rect width="960" height="520" fill="#ffffff"/>
+  <!-- Harness -->
+  <rect x="20" y="20" width="920" height="480" rx="18" fill="#eef4ff" stroke="#2f5fb3" stroke-width="3"/>
+  <text x="44" y="56" font-size="22" font-weight="700" fill="#1d3f80">Harness（器）= モデルの周りの仕組み</text>
+  <text x="44" y="82" font-size="15" fill="#1d3f80">ツール定義・権限/ガードレール・出力検証・リトライ・ログ … 「何をしてよいか／何を信じてよいか」を決める</text>
+  <!-- Graph -->
+  <rect x="50" y="104" width="860" height="300" rx="14" fill="#f3fbf3" stroke="#2e8b3e" stroke-width="3" stroke-dasharray="0"/>
+  <text x="72" y="136" font-size="20" font-weight="700" fill="#1f6a2c">Graph（構造方向）= 複数の処理・ループ・役割をつなぐ</text>
+  <text x="72" y="160" font-size="14" fill="#1f6a2c">ノード・エッジ・状態で「どの順に・どの条件で・どこへ戻るか」を明示する</text>
+  <!-- nodes -->
+  <g font-size="15">
+    <rect x="80" y="230" width="110" height="46" rx="10" fill="#fff" stroke="#2e8b3e" stroke-width="2"/>
+    <text x="135" y="259" text-anchor="middle">受付・分類</text>
+    <!-- loop 1 -->
+    <rect x="250" y="186" width="250" height="140" rx="12" fill="#fff7e6" stroke="#d98a00" stroke-width="2.5"/>
+    <text x="375" y="210" text-anchor="middle" font-weight="700" fill="#8a5600">Loop A：作成ループ</text>
+    <rect x="272" y="226" width="90" height="40" rx="8" fill="#fff" stroke="#d98a00"/>
+    <text x="317" y="252" text-anchor="middle">作る</text>
+    <rect x="390" y="226" width="90" height="40" rx="8" fill="#fff" stroke="#d98a00"/>
+    <text x="435" y="252" text-anchor="middle">検証する</text>
+    <path d="M362 240 L388 240" stroke="#d98a00" stroke-width="2" marker-end="url(#ao)"/>
+    <path d="M435 266 C435 300, 317 300, 317 270" fill="none" stroke="#d98a00" stroke-width="2" marker-end="url(#ao)"/>
+    <text x="376" y="314" text-anchor="middle" font-size="13" fill="#8a5600">直す（停止条件まで）</text>
+    <!-- loop 2 -->
+    <rect x="560" y="186" width="250" height="140" rx="12" fill="#fff7e6" stroke="#d98a00" stroke-width="2.5"/>
+    <text x="685" y="210" text-anchor="middle" font-weight="700" fill="#8a5600">Loop B：レビューループ</text>
+    <rect x="582" y="226" width="90" height="40" rx="8" fill="#fff" stroke="#d98a00"/>
+    <text x="627" y="252" text-anchor="middle">審査する</text>
+    <rect x="700" y="226" width="90" height="40" rx="8" fill="#fff" stroke="#d98a00"/>
+    <text x="745" y="252" text-anchor="middle">差し戻す</text>
+    <path d="M672 240 L698 240" stroke="#d98a00" stroke-width="2" marker-end="url(#ao)"/>
+    <path d="M745 266 C745 300, 627 300, 627 270" fill="none" stroke="#d98a00" stroke-width="2" marker-end="url(#ao)"/>
+    <text x="686" y="314" text-anchor="middle" font-size="13" fill="#8a5600">指摘がなくなるまで</text>
+    <rect x="836" y="230" width="62" height="46" rx="10" fill="#fff" stroke="#2e8b3e" stroke-width="2"/>
+    <text x="867" y="259" text-anchor="middle">完了</text>
+    <!-- graph edges -->
+    <path d="M190 253 L248 253" stroke="#2e8b3e" stroke-width="2.5" marker-end="url(#ag)"/>
+    <path d="M500 253 L558 253" stroke="#2e8b3e" stroke-width="2.5" marker-end="url(#ag)"/>
+    <path d="M810 253 L834 253" stroke="#2e8b3e" stroke-width="2.5" marker-end="url(#ag)"/>
+    <path d="M685 326 C685 380, 375 380, 375 330" fill="none" stroke="#2e8b3e" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+    <text x="530" y="392" text-anchor="middle" font-size="13" fill="#1f6a2c">条件付きエッジ：大きな差し戻しは作成ループへ</text>
+  </g>
+  <!-- harness per call -->
+  <g font-size="14" fill="#1d3f80">
+    <rect x="50" y="420" width="860" height="66" rx="12" fill="#ffffff" stroke="#2f5fb3" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="72" y="447" font-weight="700">各ノードの中の「1回のモデル呼び出し・ツール実行」もハーネスが包む</text>
+    <text x="72" y="471">Loop（時間方向）= 試す→検証→直す と停止条件 ／ Graph（構造方向）= ループと役割のつなぎ方 ／ Harness = その全部を安全に動かす器</text>
+  </g>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#d98a00"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2e8b3e"/></marker>
+  </defs>
+</svg>
